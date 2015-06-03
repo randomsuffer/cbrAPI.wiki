@@ -1,6 +1,6 @@
 ## Welcome!
 
-Here's how to [install package](https://github.com/randomsuffer/cbrAPI).
+Here's how to [install package](https://github.com/randomsuffer/cbrAPI#installation).
 
 Here's some **examples** how to use package
 ```r
